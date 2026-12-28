@@ -1,0 +1,6 @@
+{
+  "name": "Open Tax e-Faktur Reconciliation",
+  "description": "Enterprise VAT & e-Faktur Reconciliation System for Indonesia & Global Tax Compliance",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
